@@ -1,0 +1,108 @@
+
+.ai-insights-page {
+  width: 100%;
+  color: #ffffff;
+}
+
+.ai-insights-page .dashboard-heading {
+  margin-bottom: 25px;
+}
+
+.ai-insights-page .dashboard-heading h2 {
+  margin-bottom: 8px;
+}
+
+.ai-insights-page .dashboard-heading p {
+  color: #a5a5a5;
+}
+
+.insights-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.insight-stat-card {
+  background: #202020;
+  border: 1px solid #353535;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.insight-stat-card svg {
+  color: #ff7900;
+  margin-bottom: 12px;
+}
+
+.insight-stat-card h3 {
+  font-size: 25px;
+  margin: 5px 0;
+}
+
+.insight-stat-card p {
+  color: #aaaaaa;
+  margin: 0;
+  font-size: 14px;
+}
+
+.insights-panel {
+  background: #202020;
+  border: 1px solid #353535;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.insights-panel > h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 22px;
+}
+
+.insights-panel > h3 svg {
+  color: #ff7900;
+}
+
+.insight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 18px;
+  margin-bottom: 14px;
+  background: #292929;
+  border-radius: 10px;
+}
+
+.insight-item:last-child {
+  margin-bottom: 0;
+}
+
+.insight-icon {
+  color: #ff9a1f;
+  padding-top: 2px;
+}
+
+.insight-item h4 {
+  margin: 0 0 7px;
+  font-size: 16px;
+}
+
+.insight-item p {
+  margin: 0;
+  color: #b5b5b5;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.insights-note {
+  color: #999999;
+  font-size: 12px;
+  margin-top: 18px;
+}
+
+@media (max-width: 768px) {
+  .insights-stats {
+    grid-template-columns: 1fr;
+  }
+}
